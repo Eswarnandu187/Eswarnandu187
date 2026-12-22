@@ -12,9 +12,11 @@ Six agents share the work of turning a request into tested code. My favorite pro
 
 The framework tracks task dependencies, runs independent work in parallel, and combines keyword search, vector retrieval, and a code graph. It supports NVIDIA NIM and Ollama.
 
-### Drone video to 3D meshes
+### [GeoStreamFusion](https://github.com/Eswarnandu187/3D_reconstruction) &nbsp; / &nbsp; Drone video to 3D meshes
 
 For my M.Tech project, I'm training a frame selector to decide when to keep, swap, or skip a video frame. I also built checks for camera drift and gaps in coverage. On one difficult capture, the recovery step raised camera coverage from **60.8% to 98.9%**.
+
+[Project walkthrough](https://eswarnandu187.github.io/3D_reconstruction/) &nbsp; / &nbsp; [Research poster (PDF)](https://eswarnandu187.github.io/3D_reconstruction/assets/poster.pdf)
 
 ### Selective memory for language models
 
